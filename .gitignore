@@ -1,0 +1,15 @@
+# Thư mục chứa file biên dịch (Rác build)
+/Debug/
+/Release/
+
+# File đầu ra sau khi build
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+
+# File cấu hình tạm của IDE
+.mxproject
